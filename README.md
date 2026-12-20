@@ -1,19 +1,12 @@
-<a href="https://focus-forge.in"><img src="cards/hero.svg" width="100%" alt="Hi, I’m Sudeep (@MufasaXz). I build study tools and Android ROMs."></a>
+<div align="center">
+<a href="https://focus-forge.in"><img src="./cards/intro-dragon.svg" width="100%" alt="Sudeep, MufasaXz. I build study tools and Android ROMs."></a><br>
+<img src="./cards/daily-grid.svg" width="100%" alt="Daily GitHub contributions in blue"><br>
+<img src="./cards/monthly-bars.svg" width="100%" alt="Monthly contributions, streaks, active days and busiest day"><br>
+<a href="https://focus-forge.in"><img src="./cards/forge-startup.svg" width="33.333%" alt="1 startup · FocusForge helps students block distractions and track study time."></a><a href="https://focus-forge.in"><img src="./cards/forge-views.svg" width="33.333%" alt="1M+ views · FocusForge"></a><a href="https://play.google.com/store/apps/details?id=dev.focusforge.focusforge"><img src="./cards/forge-downloads.svg" width="33.333%" alt="1K+ downloads · FocusForge for Android"></a><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/next-dark.svg"><img src="./cards/next-light.svg" width="100%" alt="What I’m coding next"></picture><br>
+<img src="./cards/freefall-vision.svg" width="100%" alt="FreeFall · My idea for an AI assistant that works across Android and Windows. Guide it or take over anytime by voice or text.">
+</div>
 
-<a href="https://github.com/MufasaXz?tab=overview"><img src="cards/activity.svg" width="100%" alt="My GitHub contribution calendar and weekly activity over the past year"></a>
-
-## My startup · [FocusForge](https://focus-forge.in)
-
-I built FocusForge to help students put their phones down, stay with one subject and see where their study time goes.
-
-<img src="cards/startup.svg" width="32.5%" alt="1 startup"> <img src="cards/views.svg" width="32.5%" alt="10K+ views"> <img src="cards/users.svg" width="32.5%" alt="1K+ users">
-
-## What I’m coding
-
-<a href="https://github.com/MufasaXz/focusforge"><img src="cards/focus.svg" width="32.5%" alt="FocusForge · Dart study app"></a> <a href="https://github.com/MufasaXz/device_xiaomi_pipa"><img src="cards/pipa.svg" width="32.5%" alt="Xiaomi Pad 6 · LineageOS device tree"></a> <a href="https://github.com/MufasaXz/telegram-build-monitor"><img src="cards/monitor.svg" width="32.5%" alt="Build Monitor · Telegram alerts for Android ROM builds"></a>
-
-<img src="cards/freefall.svg" width="100%" alt="FreeFall · My next idea for Android and Windows">
-
-**My vision for FreeFall** is one AI assistant for any mix of Android phones and Windows PCs. Inspired by ChatGPT Skydive, it would see your live screens, highlight where to tap, or take a task from one device to another. Imagine finding a receipt on your phone and filling in an expense report on your PC. You could interrupt or take over anytime by voice or text.
-
-[FocusForge](https://focus-forge.in) · [All repositories](https://github.com/MufasaXz?tab=repositories)
+<p align="center">
+<a href="https://t.me/MufasaXz">Telegram · @MufasaXz</a> &nbsp;/&nbsp; <a href="https://xdaforums.com/search/search?users=MufasaXz">XDA · MufasaXz</a>
+</p>
