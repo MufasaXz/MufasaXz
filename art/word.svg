@@ -1,0 +1,10 @@
+<defs>
+<linearGradient id="ink"><stop stop-color="#81baff"/><stop offset=".5" stop-color="#d2b4ff"/><stop offset="1" stop-color="#ffb9aa"/></linearGradient>
+</defs>
+<style>
+.pen{fill:none;stroke:url(#ink);stroke-width:8;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 1;animation:write 5s ease-in-out 3}
+@keyframes write{0%{stroke-dashoffset:1}65%,100%{stroke-dashoffset:0}}
+</style>
+<g transform="translate(126 58) skewX(-9)">
+<path class="pen" pathLength="1" d="M5 44C-7 -4 92 29 154 12C85 30 89 13 76 57L40 157Q32 178 21 164Q0 133 110 78L14 95L110 78C88 123 135 46 112 73Q97 97 147 77Q112 174 175 110C251 39 169 61 172 121Q175 168 245 100C295 45 224 67 231 124Q235 157 288 115M285 44C273 -4 372 29 434 12C365 30 369 13 356 57L320 157Q312 178 301 164Q280 133 390 78L294 95L390 78M460 94C448 34 373 149 420 141Q440 139 463 81Q422 204 522 75C584 -19 523 -34 489 110Q478 182 556 97C647 -17 588 -50 551 100Q541 169 626 109"/>
+</g>
