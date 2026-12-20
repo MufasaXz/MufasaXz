@@ -54,12 +54,15 @@ def card(name, height, body, bg=paper, column=None, tile=False):
 {body}</g></g></svg>''')
 
 
-card('intro-dragon', 420, reveal(title('MUFASAXZ  /  DEVELOPER'), 0) +
+# Use the GitHub avatar at native resolution on its original gray background.
+avatar = base64.b64encode(Path('art/dragon.jpg').read_bytes()).decode()
+dragon = f'<image x="430" y="-20" width="460" height="460" href="data:image/jpeg;base64,{avatar}"/>'
+card('profile-dragon', 420, reveal(title('MUFASAXZ  /  DEVELOPER'), 0) +
      reveal(label(30, 170, 'Hi, I’m', 124, 'serif'), .1) +
      reveal(label(28, 290, 'Sudeep', 145, 'italic', blue), .23) +
      reveal(label(34, 355, 'I build study tools and Android ROMs.', 21, 'sans') +
             label(34, 390, 'focus-forge.in  ↗', 17, 'mono', blue), .45) +
-     reveal(Path('art/dragon.svg').read_text(), .15))
+     reveal(dragon, .15), '#efefef')
 
 vision = [
     'My idea for FreeFall is one AI assistant for Android phones and Windows PCs.',
@@ -67,9 +70,11 @@ vision = [
     'from one device to another. You could take over anytime by voice or text.',
 ]
 body = Path('art/word.svg').read_text()
+credit = label(440, 246, 'Inspired by ChatGPT Skydive', 29, 'italic', 'black')
+body += reveal(f'<g text-anchor="middle">{credit}</g>', 4.35)
 for i, line in enumerate(vision):
-    body += reveal(f'<g text-anchor="middle">{label(440, 256+i*30, line, 20, "sans", "black")}</g>', 4.5+i*.16)
-card('freefall-vision', 358, body, 'white')
+    body += reveal(f'<g text-anchor="middle">{label(440, 293+i*30, line, 20, "sans", "black")}</g>', 4.5+i*.16)
+card('freefall-skydive', 395, body, 'white')
 
 
 def italic(text, color=ink):
