@@ -347,7 +347,7 @@
 <rect class="cell" style="animation-delay:2.175s" x="749.0" y="96" width="12" height="12" rx="3" fill="#1a3be0"><title>2026-11-15 · 22</title></rect>
 <rect class="cell" style="animation-delay:2.195s" x="749.0" y="111" width="12" height="12" rx="3" fill="#e2e2de"><title>2026-11-16 · 0</title></rect>
 <rect class="cell" style="animation-delay:2.215s" x="749.0" y="126" width="12" height="12" rx="3" fill="#e2e2de"><title>2026-11-17 · 0</title></rect>
-<rect class="cell" style="animation-delay:2.235s" x="749.0" y="141" width="12" height="12" rx="3" fill="#c8d3ff"><title>2026-11-18 · 2</title></rect>
+<rect class="cell" style="animation-delay:2.235s" x="749.0" y="141" width="12" height="12" rx="3" fill="#94a8ff"><title>2026-11-18 · 3</title></rect>
 <rect class="cell" style="animation-delay:2.255s" x="749.0" y="156" width="12" height="12" rx="3" fill="#e2e2de"><title>2026-11-19 · 0</title></rect>
 <rect class="cell" style="animation-delay:2.275s" x="749.0" y="171" width="12" height="12" rx="3" fill="#c8d3ff"><title>2026-11-20 · 1</title></rect>
 <rect class="cell" style="animation-delay:2.295s" x="749.0" y="186" width="12" height="12" rx="3" fill="#e2e2de"><title>2026-11-21 · 0</title></rect>
@@ -366,7 +366,7 @@
 <rect class="cell" style="animation-delay:2.325s" x="779.0" y="171" width="12" height="12" rx="3" fill="#e2e2de"><title>2026-12-04 · 0</title></rect>
 <rect class="cell" style="animation-delay:2.345s" x="779.0" y="186" width="12" height="12" rx="3" fill="#e2e2de"><title>2026-12-05 · 0</title></rect>
 <rect class="cell" style="animation-delay:2.250s" x="794.0" y="96" width="12" height="12" rx="3" fill="#e2e2de"><title>2026-12-06 · 0</title></rect>
-<rect class="cell" style="animation-delay:2.270s" x="794.0" y="111" width="12" height="12" rx="3" fill="#e2e2de"><title>2026-12-07 · 0</title></rect>
+<rect class="cell" style="animation-delay:2.270s" x="794.0" y="111" width="12" height="12" rx="3" fill="#6280ff"><title>2026-12-07 · 8</title></rect>
 <rect class="cell" style="animation-delay:2.290s" x="794.0" y="126" width="12" height="12" rx="3" fill="#2f55ff"><title>2026-12-08 · 14</title></rect>
 <rect class="cell" style="animation-delay:2.310s" x="794.0" y="141" width="12" height="12" rx="3" fill="#e2e2de"><title>2026-12-09 · 0</title></rect>
 <rect class="cell" style="animation-delay:2.330s" x="794.0" y="156" width="12" height="12" rx="3" fill="#e2e2de"><title>2026-12-10 · 0</title></rect>
@@ -379,5 +379,6 @@
 <rect class="cell" style="animation-delay:2.355s" x="809.0" y="156" width="12" height="12" rx="3" fill="#1a3be0"><title>2026-12-17 · 59</title></rect>
 <rect class="cell" style="animation-delay:2.375s" x="809.0" y="171" width="12" height="12" rx="3" fill="#e2e2de"><title>2026-12-18 · 0</title></rect>
 <rect class="cell" style="animation-delay:2.395s" x="809.0" y="186" width="12" height="12" rx="3" fill="#1a3be0"><title>2026-12-19 · 21</title></rect>
-<rect class="cell" style="animation-delay:2.300s" x="824.0" y="96" width="12" height="12" rx="3" fill="#6280ff"><title>2026-12-20 · 6</title></rect>
+<rect class="cell" style="animation-delay:2.300s" x="824.0" y="96" width="12" height="12" rx="3" fill="#1a3be0"><title>2026-12-20 · 50</title></rect>
+<rect class="cell" style="animation-delay:2.320s" x="824.0" y="111" width="12" height="12" rx="3" fill="#e2e2de"><title>2026-12-21 · 0</title></rect>
 <g style="animation:rise .55s 2.30s ease-out both"><text x="675" y="223" fill="#66666d" font-family="ffmono" font-size="11">less</text><text x="804" y="223" fill="#66666d" font-family="ffmono" font-size="11">more</text><rect x="711" y="213" width="11" height="11" rx="2" fill="#e2e2de"/><rect x="725" y="213" width="11" height="11" rx="2" fill="#c8d3ff"/><rect x="739" y="213" width="11" height="11" rx="2" fill="#94a8ff"/><rect x="753" y="213" width="11" height="11" rx="2" fill="#6280ff"/><rect x="767" y="213" width="11" height="11" rx="2" fill="#2f55ff"/><rect x="781" y="213" width="11" height="11" rx="2" fill="#1a3be0"/></g></g></g></svg>
